@@ -1,0 +1,5 @@
+fastmcp>=2.0.0
+MetaTrader5>=5.0.45
+matplotlib>=3.7
+reportlab>=4.0
+pywin32>=306        # only for tools/inspect_mt5.py & debug_tabs.py (diagnostics)
